@@ -1,0 +1,6 @@
+# Personal AniList data: never commit this directory
+data/
+*.token
+.env
+.env.*
+!.env.example
